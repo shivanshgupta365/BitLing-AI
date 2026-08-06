@@ -1,0 +1,12 @@
+{
+  "name": "Bitling AI",
+  "short_name": "Bitling AI",
+  "description": "A native macOS creator platform for lively AI desktop companions.",
+  "icons": [
+    { "src": "/app-icon.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#f3ede4",
+  "background_color": "#f3ede4",
+  "display": "standalone"
+}

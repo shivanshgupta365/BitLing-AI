@@ -1,0 +1,11 @@
+{
+  "id": "el-drago",
+  "displayName": "El Drago",
+  "description": "A compact silver-and-violet battle top with a flat Dragon crest face bolt that can summon the spectral Dragon Emperor.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp",
+  "signatureAtlasPath": "signature-atlas.webp",
+  "visualBounds": {
+    "robot": { "x": 0, "y": 0, "width": 192, "height": 208 }
+  }
+}

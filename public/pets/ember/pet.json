@@ -1,0 +1,10 @@
+{
+  "id": "ember",
+  "displayName": "Ember",
+  "description": "A warm creative dragon with an attached living tail spark.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp",
+  "visualBounds": {
+    "robot": { "x": 0, "y": 0, "width": 192, "height": 208 }
+  }
+}

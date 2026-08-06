@@ -1,0 +1,12 @@
+{
+  "id": "atlas",
+  "displayName": "Atlas",
+  "description": "A brave, steady AI companion who helps turn ambitious ideas into working reality.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp",
+  "vehicleAtlasPath": "vehicle-atlas.webp",
+  "visualBounds": {
+    "robot": { "x": 0, "y": 0, "width": 192, "height": 208 },
+    "truck": { "x": 0, "y": 48, "width": 192, "height": 160 }
+  }
+}

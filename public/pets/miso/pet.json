@@ -1,0 +1,10 @@
+{
+  "id": "miso",
+  "displayName": "Miso",
+  "description": "A gentle focus companion who curls up beside your work.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp",
+  "visualBounds": {
+    "robot": { "x": 0, "y": 0, "width": 192, "height": 208 }
+  }
+}

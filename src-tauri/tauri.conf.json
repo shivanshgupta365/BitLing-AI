@@ -1,0 +1,103 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Bitling AI",
+  "version": "0.1.0",
+  "identifier": "com.ssg.bitlingai",
+  "build": {
+    "beforeDevCommand": "./node_modules/.bin/vite --host 127.0.0.1",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "./node_modules/.bin/tsc -p tsconfig.app.json --noEmit && ./node_modules/.bin/tsc -p tsconfig.node.json --noEmit && ./node_modules/.bin/vite build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "macOSPrivateApi": true,
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Bitling Companion",
+        "width": 330,
+        "height": 350,
+        "minWidth": 330,
+        "minHeight": 350,
+        "resizable": false,
+        "decorations": false,
+        "shadow": false,
+        "transparent": true,
+        "backgroundColor": "#00000000",
+        "alwaysOnTop": true,
+        "visibleOnAllWorkspaces": true,
+        "skipTaskbar": true,
+        "visible": true,
+        "focus": false
+      },
+      {
+        "label": "platform",
+        "title": "Bitling AI",
+        "url": "index.html?surface=platform",
+        "width": 980,
+        "height": 700,
+        "minWidth": 860,
+        "minHeight": 620,
+        "resizable": true,
+        "decorations": true,
+        "shadow": true,
+        "transparent": false,
+        "backgroundColor": "#f3ede4",
+        "visible": true,
+        "focus": true
+      },
+      {
+        "label": "chat",
+        "title": "Bitling Link",
+        "url": "index.html?surface=chat",
+        "width": 360,
+        "height": 480,
+        "minWidth": 360,
+        "minHeight": 360,
+        "maxWidth": 360,
+        "maxHeight": 480,
+        "resizable": false,
+        "decorations": false,
+        "shadow": false,
+        "transparent": true,
+        "backgroundColor": "#00000000",
+        "alwaysOnTop": true,
+        "visibleOnAllWorkspaces": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "focus": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: asset: https:; style-src 'self' 'unsafe-inline'; connect-src 'self' https: ipc: http://ipc.localhost",
+      "assetProtocol": {
+        "enable": true,
+        "scope": ["$APPDATA/bitlings/**", "$RESOURCE/pets/**", "$HOME/Library/Application Support/Bitling AI/bitlings/**"]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["dmg", "app"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "resources": [
+      "resources/pets/**/*",
+      "resources/models/**/*",
+      "bin/llama-server-aarch64-apple-darwin",
+      "bin/LICENSE.llama.cpp.txt",
+      "bin/libggml-base.0.dylib",
+      "bin/libggml-blas.0.dylib",
+      "bin/libggml-cpu.0.dylib",
+      "bin/libggml-metal.0.dylib",
+      "bin/libggml-rpc.0.dylib",
+      "bin/libggml.0.dylib",
+      "bin/libllama-common.0.dylib",
+      "bin/libllama-server-impl.dylib",
+      "bin/libllama.0.dylib",
+      "bin/libmtmd.0.dylib"
+    ],
+    "category": "Utility",
+    "shortDescription": "Create and live with lively AI desktop companions"
+  }
+}

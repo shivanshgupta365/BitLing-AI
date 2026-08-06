@@ -1,0 +1,10 @@
+{
+  "id": "byte",
+  "displayName": "Byte",
+  "description": "An agile finder fox who helps surface apps and recent files.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp",
+  "visualBounds": {
+    "robot": { "x": 0, "y": 0, "width": 192, "height": 208 }
+  }
+}
